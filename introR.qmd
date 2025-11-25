@@ -1,0 +1,728 @@
+---
+title: Oficina de Introdução ao R
+subtitle:  X Seminário Discente PPGS/UFMG
+author: Alisson Soares
+date: 27 Nov 2025
+execute:
+  echo: true 
+  warning: false
+  message: false
+format:
+  revealjs:
+    incremental: true   
+    scrollable: true
+---
+
+
+<!-- https://quarto.org/docs/presentations/ 
+  https://forms.gle/eUFqKMENYbTSKNmL6
+  Oficinas - X Seminário Discente PPGS/UFMG
+  27/11 – Sala 3015 – 17h às 19h
+  📊 Introdução ao R para análise de dados
+  com Alisson
+  ```{r }
+#| eval: false
+#| echo: false
+#  https://cran.r-project.org/web/packages/qrcode/qrcode.pdf 
+  qr <- qrcode::qr_code("https://github.com/SoaresAlisson?tab=repositories")
+  plot(qr)
+  ```
+-->
+
+Quem sou eu?
+
+- Formado em Ciências Socias, História da Ciência, Mestrado e Doutorado em Sociologia pela UFMG (Sanduíche em Bonn-Alemanha)
+- Pós-Doutorado pela UFPE com [Davi Moreira](httpS://davi-moreira.github.io/) em Text-as-data
+- Pesquisador do [LABHDUFBA](https://labhdufba.github.io/)
+- Trabalho com R desde 2020 com Text Mining, Processamento de Linguagem Natural, text-as-data, desinformação e teorias da conspiração.
+
+## Plano Geral
+
+- Visão geral sobre R e suas funcionalidades
+- Programando com R
+
+
+
+## Por que Programação?
+
+> "Programming as a profession is only moderately interesting. You're much better off using code as your secret weapon in another profession. People who can code in biology, medicine, government, **sociology**, physics, history and mathematics are respected and can do amazing things to advance those disciplines". _Zed Shaw. Advice from an Old Programmer._
+
+- ciência de dados, análise de dados
+- Humanidades digitais / ciências sociais computacionais / ciência política computacional / ciências da comunicação computacional / métodos digitais
+
+- Programação é como Lego:
+- Ao invés de adequar seu problema de pesquisa às ferramentas disponíveis, pode-se adequar as ferramentas de pesquisa às necessidades dos problemas.
+
+## Por que Programação?
+
+- Programação, assim como aprendizado de línguas, é um círculo de dependências mútuas:
+  - "Para entender X, é preciso entender Y; para entender Y é necessário X"
+
+## Por quê R?
+
+- R é gratuito, de código aberto
+- R é usado na academia, governos e em parte da Indústria.
+- Ciência de Dados: Python vs. R vs. Julia.
+- R possui pipe nativo! `x |> f()`
+
+## Para quê R?
+
+- Captação de dados: raspagem com com Rvest, uso de API com httr2 
+- trabalhar com dados:
+  - Base de dados muito grandes. "No Excel 2010, o tamanho máximo da planilha é 1.048.576 linhas por 16.384 colunas"
+  - Limitação do R: RAM: ["a good rule of thumb is that your machine needs 2-3x the RAM of the size of your data."](https://rviews.rstudio.com/2019/07/17/3-big-data-strategies-for-r/)
+  - bases maiores que a memória RAM no R: Polars, DuckDb. 
+- Trabalhar com análise de redes: igraph, tidygraph, ggraph
+
+## Para quê R? (continuação)
+
+- Visualização de dados: ggplot2 e derivados. Gráficos interativos.
+- Confecção de mapas: maps, rnaturalearth, SF, [GeoBr](https://ipeagit.github.io/geobr/)
+- Com [RMarkdown](https://rmarkdown.rstudio.com/):
+  - criação de [artigos científicos](https://pkgs.rstudio.com/rticles/), [livros (online e pdf)](https://bookdown.org/), sites, blogs, [apresentações](https://quarto.org/docs/presentations/)
+  - relatórios automáticos, dashboards, AppsWeb.
+  - Rmarkdown vem sendo substituidos pelo [Quarto](https://quarto.org/), menos focado exclusivamente em R, e também em Python, Julia, SQL, etc.
+- análise textual, Processamento de Linguagem Natural: Quanteda, tidytext, wordcloud2, ggwordcloud.
+
+
+## História
+
+A linguagem R foi criada no ano de 1993 por Ross Ihaka e Robert Gentleman do Departamento de Estatística da Universidade de Auckland, da Nova Zelândia, se baseando na linguagem S (por sua vez, criada em 1976). O anúncio oficial de lançamento do R ocorreu em 23 de abril de 1997.
+
+- [IHAKA, Ross; GENTLEMAN, Robert. "R: A Language for Data Analysis and Graphics". Journal of Computational and Graphical Statistics. 5 (3): 299. set.1996 doi:10.2307/1390807. ISSN 1061-8600. JSTOR 1390807.](https://www.jstor.org/stable/1390807)
+- O Podcast **History of Computing** com Charles Edge fez um episódio sobre a história do R (em inglês) link: [podbay](https://podbay.fm/p/the-history-of-computing/e/1648825146).
+
+## História
+
+![timeline da história do R](www/r-timeline.png)
+
+Fonte da imagem: GIRORGI, et al.["The R Language: An Engine for Bioinformatics and Data Science"](https://mdpi-res.com/d_attachment/life/life-12-00648/article_deploy/life-12-00648-v2.pdf). Life.  2022, 12, 648.
+
+---
+
+R é uma linguagem aberta e gratuita, mutiplataforma (roda em Linux, Windows e Mac), publicada sob a licença General Public License (GNU).
+O R é criado por estatísticos e é bem popular no mundo acadêmico. O R vem com diversos pacotes e funções nativamente.
+Só para ter uma ideia desta quantidade (números provavelmente desatualizados):
+
+| Pacote    | Número de funções |
+|-----------|-------------------|
+| base      | 1244              |
+| datasets  | 104               |
+| graphics  | 87                |
+| grDevices | 112               |
+| methods   | 203               |
+| utils     | 215               |
+| stats     | 449               |
+
++ CRAN: [23203 packages](https://cran.r-universe.dev/articles)
+  - [Available CRAN Packages By Name](https://cran.r-project.org/web/packages/available_packages_by_name.html)
+  - [Pacotes no CRAN por categoria](https://cran.r-project.org/web/views/)
+
+- Ninguém irá dominar estes pacotes e suas funções, mais ainda os pacotes específicos que iremos instalar.
+
+
+
+## Onde e como rodar R
+
+### Local:
+Do mais fácil para o mais avançado:
+
+- [Jamovi](https://www.jamovi.org/), Um "SPSS" que entende R, mas é [GUI](https://pt.wikipedia.org/wiki/Interface_gr%C3%A1fica_do_utilizador).
+- [Rstudio](https://posit.co/download/rstudio-desktop/)
+- [Positron](https://posit.co/products/ide/positron/)
+- [VSCode]() + plugins
+- [R.Nvim](https://github.com/R-nvim/R.nvim) (usuários avançados): requer o editor de texto [Nvim](https://neovim.io/).
+
+::: {.notes}
+
+Thiago de Arruda https://github.com/tarruda
+Lua 
+Jackson Aquino UFC
+:::
+
+## Onde e como rodar R
+
+### Nuvem (Cloud)
+
+- [Jamovi cloud](https://www.jamovi.org/cloud.html)
+- [Posit Cloud](https://posit.cloud/), tem contas gratuitas e pagas
+- [google.colab](https://www.geeksforgeeks.org/r-language/how-to-use-r-with-google-colaboratory/)
+- [WebR](https://webr.sh/) com WebAssembly (tecnologia recente, em desenvolvimento)
+
+
+
+
+
+# Programando em R
+
+- O quê saber: CRUD (Create Read Update Delete)
+
+## Rbase x Tidyway (tidyverse)
+
+Há dois estilos/sintaxes/modos de programar no R: 
+
+- RBase, o modo tradicional
+- [Tidy way](https://r4ds.hadley.nz/data-tidy.html), introduzido por Hadley Wickham, e o tidyverse da Posit.
+
+- Tipos de arquivo:
+- `.R` (tudo é código); `.Rmd` (R markdown): pedaços de código (_chunks_) e texto em markdown.
+  - Arquivos de dados do `.Rds` e `.Rdata`
+
+## Obtendo Ajuda no R
+A primeira coisa a se aprender é como conseguir ajuda, como conseguir a informação que precisamos.
+A busca por ajuda é uma constante, mesmo entre os mais experientes.
+
+- Ver a documentação no R ([RTFM](https://en.wikipedia.org/wiki/RTFM)!)
+- Ver a documentação do pacote no CRAN, Github, etc.
+- Mecanismo de busca especializado em R [https://rseek.org/](https://rseek.org/).
+- Em mecanismos de busca tradicional, terminar a query com "in R", Ex.: "how to convert from list to vector in R"
+- Perguntando para LLMs (Inteligência Artificial), mas **sempre** com pé atrás.
+
+## Obtendo Ajuda no R
+- Ver fóruns de discussão:
+  - [Stackoverflow](https://stackoverflow.com/)
+  - Telegram: [R-Brasil](https://t.me/rbrasiloficial) e [R-Humanidades](https://t.me/R_humanidades).
+  - [R-Ladies](https://rladies.org/) "R-Ladies is a worldwide organization whose mission is to promote gender diversity in the r community."
+  - [Github](https://github.com/) do pacote, nas issues
+  - Reddit
+
+- Dicas em Foruns:
+  - Sua pergunta certamente já foi respondida em algum lugar
+  - Código de etiqueta: "Não pergunte se pode perguntar"
+
+---
+
+Uma boa dica de mecanismo de busca (como o Google, Bing, DuckDuckGo, etc.) e que é especializado em R é o [https://rseek.org/](https://rseek.org/).
+
+![Buscador rseek: buscando apenas assuntos relacionados ao R](www/rseek.png)
+
+---
+
+Uma dica adicional é acrescentá-lo como mais uma opção de buscador em seu navegador de internet (ver figura mais abaixo).
+
+![Adicionando o Rseek como uma opção de buscador no Firefox](www/rseek_addfirefox.png)
+
+## Obtendo ajuda de dentro do R (e do RStudio)
+
+(role a barra lateral)
+
+![Help do Rstudio](www/RStudio-Help.png)
+
+| Comando  | Descrição  | Exemplo de uso  |
+|----------|------------|-----------------|
+| `help.start()` | para abrir o sistema de ajuda em HTML no seu navegador | `help.start()`  |
+| `help("função")` ou `?funcao()` | Acesso à documentação de funções, data sets e outros. No Rstudio, a ajuda é aberta na aba "Help". Caso rode direto no console, sem o RStudio, uma vez dentro da página de ajuda, digite `/` para realizar busca e `q` para sair | `?getwd` ou `help(getwd)` |
+| `help(função, package="NOME_PACOTE")` | para obter ajudar de um pacote que não foi carregado | `help(rlm, package="MASS")` Ajuda para a função rlm() do pacote MASS  |
+| `help(package = 'NOME_PACOTE')` | Mostra um índice de páginas de ajuda para o pacote | `help(package = 'dplyr'`       |
+| `example()` | Mostra exemplos de uso da função | `example(grep)` |
+| `help.search()` ou `??busca`    | Para busca mais vaga. Caso não se lembre do nome exato da função, ou caso busque uma função que faça determinada tarefa | `??regression` mostra diversas funções de diversos pacotes que contém a palavra "regression" |
+| `RSiteSearch()` | Busca no seu navegador (browser) um padrão/assunto em sites especializados em R | `RSiteSearch("text analysis")` |
+| `args()`    | Mostra os argumentos que uma função pode receber. | `args(grep)`|
+| `apropos()` | Busca pelo nome de uma função. Útil quando não lembramos exatamente o nome de uma função | `apropos("grep")`              |
+| `demo()`    | Lista todas as demonstrações de todos os seus pacotes  | `demo()` |
+| `demo(package="package-name")`  | lista as demonstrações de um pacote particular | `demo(package="stats")` |
+| `lsf.str("package:nome_do_pacote")` | Mostra as funções do pacote (que precisa já ter sido carregado) | `lsf.str("package:dplyr")`|
+| `ls("package:nome_do_pacote")` | Mostra os objetos do pacote (que precisa já ter sido carregado) | `ls("package:dplyr")`|
+|`search()`| Lista os pacotes já carregados |`search()`|
+
+Fonte: Versão expandida de [Getting Help with R](https://www.r-project.org/help.html).
+ 
+
+Outra dica é buscar a documentação do pacote no [site do CRAN](https://cran.r-project.org/search.html) ou buscar por problemas específicos no site [Stack Overflow](https://stackoverflow.com/).
+
+## Operações matemáticas básicas no R
+
+Operadores
+```{r }
+#| echo: true
+1 + 1
+3-2
+4/2
+# 3 elevado a 2
+3**2
+# checando a sobra de divisões: %%
+4 %% 2
+5 %% 2
+```
+
+## Tipos de Dados no R (data types) {#RDataTypes}
+
+> "Tudo que existe no R é um objeto" (John Chambers, *apud* [WICKHAM](https://adv-r.hadley.nz/base-types.html))
+
+Tipos de dados se referem à forma mais simples de objetos, ou tipos de dados atômicos do R (R atomic data types) <!-- Everything in R programming language is an object. Hence, when we talk about data types in R we refer to the simplest data objects we can handle, that are also known as R atomic data types. https://r-coder.com/data-types-r/#Raw_data_type_in_R --> 
+<!-- Há cerca de [25 tipos de dados no R, ou "base types"](https://adv-r.hadley.nz/base-types.html). -->
+Os seis tipos de dados básicos são:
+
+
+|              | Tipo de dado no R         | Exemplo de uso|
+|---------------|---------------------------|--------------------------|
+| 1| [character](https://stat.ethz.ch/R-manual/R-devel/library/base/html/character.html) ou "string" (texto) | "a", "bla", "Fulano de tal" |
+| 2 | [numeric](https://stat.ethz.ch/R-manual/R-devel/library/base/html/numeric.html) (real ou decimal) | `-2`, `43`, `3,333333` |
+| 3 | [integer](https://stat.ethz.ch/R-manual/R-devel/library/base/html/integer.html) (integral) | `3L` (O "L" é o modo que o R entende que é um integral) |
+| 4 | [logical](https://stat.ethz.ch/R-manual/R-devel/library/base/html/logical.html) (lógico) | `TRUE` ou `FALSE` |
+| 5 | [complex](https://stat.ethz.ch/R-manual/R-devel/library/base/html/complex.html) (complexo) | `1-4i` (números complexos com partes reais e imaginárias) |
+| 6 | [raw](https://stat.ethz.ch/R-manual/R-devel/library/base/html/raw.html) (bytes, para arquivos com dados binários) | O raw é de uso raro. `> charToRaw('olá')` resulta em: `6f 6c c3 a1`|
+
+
+## Tipos de Dados no R (data types) {#RDataTypes}
+
+- Integrais ou "_integer_" são um tipo de dado sem frações, ou números inteiros, podendo ser positivos ou negativos.
+- Tipos reais, ou _float_ são números que possuem fração. Estes nomes tem a ver com o modo com o computador salva esta informação.
+  O _float_ possui tamanho de 4 bytes, e se o número possuir mais de 7 dígitos, o valor é arredondado para 7.
+  Já o "double" ou `<dbl>`  double-precision floating point number possui 8 bytes, o "dobro" do _float_, podendo chegar a 15 dígitos de acurácia. 
+  o que lhe confere maior acurácia, mas também ocupa mais espaço e requer mais processamento computacional. 
+  Esta diferença entre integer e double no passado representava ganho considerável na performance computacional, apesar de hoje em dia não ser mais tão relevante,
+  Se quiser saber melhor sobre float e double, veja [este artigo "Float vs Double"](https://hackr.io/blog/float-vs-double)). Algumas linguagens possuem até o tipo "long double" ou big decimal, que possuem acurácia maior que o double. Portanto, "double" tem recebe este nome pelo modo como é salvo no computador.
+
+### Comentando o código {#coment}
+
+Nas linguagens de programação é possível acrescentar comentários para orientar os humanos e que não serão lidos pelo computador.
+Cada linguagem tem o seu próprio padrão.
+No R, assim como em muitas linguagens de programação, os comentários no código são feito com a tralha `#` ou hashtag, jogo da velha, etc.
+Tudo que vier depois deste símbolo é então ignorado.
+
+```{r}
+print("Olá mundo!")
+print("Olá mundo R!") # comentário que o computador ignora
+# Também este comentário é ignorado
+```
+
+
+## Variáveis
+
+```{r,  collapse=TRUE, cache=TRUE}
+# Criando uma string, texto (character). Tem de ser delimitado entre aspas
+minha_variavel_texto <- "bla"
+minha_variavel_texto 
+class(minha_variavel_texto)
+```
+
+Criando uma variável numérica. Não pode ser delimitado por aspas.
+```{r }
+minha_variavel_numerica <- 2
+minha_variavel_numerica
+class(minha_variavel_numerica)
+
+# Criando um integral:
+minha_variavel_integral <- 5L
+minha_variavel_integral
+class(minha_variavel_integral)
+```
+
+Criando um variável lógica. Também sem aspas.
+```{r }
+## 5 é maior que 3?
+minha_variavel_logica <- 5 > 3
+minha_variavel_logica
+class(minha_variavel_logica)
+## 5 é menor que 3?
+minha_variavel_logica2 <- 5 < 3
+minha_variavel_logica2
+minha_variavel_logica3 <- TRUE # É possível atribuir
+minha_variavel_logica3
+minha_variavel_logica4 <- F # Também é possível usar abreviaturas "T" e "F"
+minha_variavel_logica4
+```
+
+```{r }
+# Criando um número complexo:
+numero_complexo <- 3 + 2i     
+numero_complexo
+class(numero_complexo)
+
+# Convertendo para raw
+## convertendo character para raw
+meuraw <- charToRaw('teste')
+meuraw
+class(meuraw)
+```
+
+## Convertendo dados
+
+Na criação de tipos de dados, pode-se usar de coerção (coercion) através das funções `as.`
+
+| Função         | Coerção para |
+|----------------|--------------|
+| `as.numeric`   | Numeric      |
+| `as.integer`   | Integer      |
+| `as.double`    | Double       |
+| `as.character` | Character (string)   |
+| `as.logical`   | Boolean      |
+| `as.raw`       | Raw          |
+
+
+## Estrutura de dados no R (Data Structures)
+
+
+### Vetor (_vector_) {#vectors}
+Como dito no [manual do R](https://cran.r-project.org/doc/manuals/R-lang.html#Basic-types), "Pode-se conceber vetores como células contíguas contendo dados" (_Vectors can be thought of as contiguous cells containing data"_), ou uma série de valores do mesmo tipo de dado.
+Vetor é a estrutura de dados mais comum no R, os tipos básicos de vetores atômicos são aqueles seis mencionados anteriormente.
+Criamos vetores com a função `c()` de "concatenate" ou "combine".
+No caso de strings (character), deve-se colocar os valores dentro de aspas:
+
+```{r,  collapse=TRUE, cache=TRUE}
+meu_vetor <- c("bla", "ble", "bli", "blo", "blu") # criando o vetor com strings
+meu_vetor # imprimindo na tela o vetor que acabamos de criar
+class(meu_vetor)
+
+length(meu_vetor) # observando quantos itens possui nosso vetor
+
+meu_vetor[3]  # acessando o item do 3 de nosso vetor
+meu_vetor[1:3]  # acessando do item 1 ao 3 de nosso vetor
+
+# Criando um vetor de valores booleanos
+# Não se usa aspas nesse caso
+vetor_logico <- c(TRUE, FALSE, FALSE) # criando um vetor de valores booleanos
+class(vetor_logico)
+
+# Criando um vetor com diferentes tipo de dados
+vetor_pan <- c("bla", 3, TRUE, 5L)
+vetor_pan
+
+# criando uma sequência numérica de 2 a 8. Desta vez não iremos salvar em uma variável
+2:8
+letters[1:7]
+
+# Comparando dois vetores
+v1 <- c(1, 2, 3, 4, 5)
+v2 <- c(2, 4, 6, 8, 10)
+v1 == v2
+v1 %in% v2
+v1[v1 %in% v2]
+v1[!v1 %in% v2]
+```
+
+Tanto números simples (ex.: `2.5`) como strings (ex.: "Olá mundo R!") tem comprimento (_length_) 1. Já, por exemplo,  `c('Olá', 'mundo', 'R')` possui comprimento 3.
+```{r,  collapse=TRUE, cache=TRUE}
+length('Olá mundo R')
+length(c('Olá', 'mundo', 'R'))
+```
+Vetores podem ser de dois tipos: 1) atômicos, ou 2) listas.
+Mas o mais frequênte é encontrarmos "vetor" como sinônimo de "vetor atômico", e listas serem consideradas como algo à parte.
+<!-- although the term “vector” most commonly refers to the atomic types not to lists. --> Para examinarmos os vetores, podemos usar as funções:  `class()`, para saber o tipo, `length()`, para saber quantos elementos possui e `str()`, bastante útil ao lidarmo com dataframes, o comando mostra a estrutura básica: quantos elementos, quantas colunas (se houver), uma amostra dos elementos. 
+Há ainda o comando `typeof()`, mas recomendamos usar o `class()` para evitar confusão.
+
+É ainda possível também atribuir nomes aos elementos de um vetor usando a função `names()`
+
+```{r, collapse=TRUE}
+valores <-  c(12, 34, 13) # Criando um vetor
+nomes <- c("banana", "uva", "abacate") # Criando vetor com os nomes
+names(valores) <- nomes # atribuindo o vetor "nomes" como titulo do vetor "valores"
+valores # imprimindo o vetor com nomes e valores
+names(valores) # imprimindo apenas os nomes
+
+class(valores)
+```
+
+### Fator (_Factor_) {#fatores}
+
+Considere a seguinte tabela fictícia:
+
+| Nome     | Altura(cm) | Região do país |
+|----------|------------|----------------|
+| Fulano   | 175        | NE             |
+| Ciclano  | 134        | SE             |
+| Beltrano | 166        | S              |
+| João     | 187        | S              |
+| Maria    | 173        | NE             |
+| José     | 159        | CO             |
+| Joaquim  | 161        | SE             |
+
+Se em uma coluna certos valores se repetem, podemos considerá-los como "fatores".
+No caso, a coluna "Nome" possui valores únicos, a coluna "Altura" também, mas a coluna "Região" possui uma quantidade limitada de valores que se repetirão: N,S,NO,SE,CO.
+Podemos então considerar os valores desta coluna como "fatores".
+Fatores podem ser tanto strings, como no caso acima, como integrais, como no caso da idade de estudantes de uma mesma turma.
+
+Um exemplo prático:
+
+```{r cars, echo = TRUE, error=TRUE, collapse=T}
+# Criando um vetor de caracteres com siglas de aeroportos brasileiros
+aeroportos <- c("BSB", "CON", "BSB", "VIC", "GUA", "FOR", "MAO","GUA", "CON", "CON", "REC", "UDI", "VIC", "GUA")
+table(aeroportos)
+
+# Se tento criar um barplot com os valores, dá erro:
+barplot(table(aeroportos))
+
+# Temos de transformar os dados em um fator, que vamos chamar de "aeroportos.factor"
+aeroportos.fator <- factor(aeroportos)
+# Perceba que "Levels" mostra os valores sem repetição
+aeroportos.fator 
+# Mostrando a frequência de cada termo com a função 'summary()'
+summary(aeroportos.fator) 
+
+# Agora é possível gerar o gráfico de barras (barplot)
+barplot(summary(aeroportos.fator))
+```
+
+Fatores são comuns em tabelas, mas são raros em análise textual.
+Assim, ao trabalhar com análise textual, convém mudar as opções globais de strings, para não serem consideradas fatores:
+
+```{r,  collapse=TRUE, cache=TRUE}
+options(stringsAsFactors = FALSE)
+# ou podemos transformar informações em fatores através do comando 
+aeroportos.fator <- as.factor(aeroportos)
+aeroportos.fator 
+```
+
+Fator é um tipo de dado usado para campos com valores pré-definidos, valores finitos, como em dados categóricos. Assim, por exemplo, raça, ou status matrimonial contém um número finito de valores (solteira(o), amasiada(o), casada(o), divorciada(o), viúva(o)). No caso dos aeroportos, podemos ver os valores únicos com o comando `levels()`
+
+```{r, collapse=TRUE}
+levels(aeroportos.fator)
+```
+
+
+
+### Matriz (Matrix) {#matrix}
+
+![matrizes](www/matriz.jpg)
+
+Vejamos as matrizes.
+Podemos pensar em matrizes como tabelas contendo dados do mesmo tipo.
+Vamos gerar uma matriz para termos contato com uma.
+
+```{r matrix, collapse=TRUE}
+# 1:12=Os elementos da nossa matriz, 1 a 12
+# 4=linhas no eixo vertical 3=linhas no eixo horizontal
+minha.matriz <- matrix(1:12, 4, 3)
+minha.matriz
+
+# Acessando itens, linha 2, coluna 3
+minha.matriz[2, 3]
+
+# Acessando uma linha inteira
+minha.matriz[2, ]
+```
+
+
+
+## Data Frames {#dataframes}
+```{r r_dataframe,  collapse=TRUE, cache=TRUE}
+# Criando 3 vetores com valores aleatórios
+idade <-  as.integer(c(12,23,35)) 
+genero <- as.character(c("fem", "mas", "fem")) 
+raça <- as.character(c("pret", "branc", "pard")) 
+
+# Jogando estes vetores no nosso dataframe, que vamos nomear de "df"
+df <- data.frame(idade, genero, raça) 
+df # vendo nosso dataframe no console
+
+# ver o dataframe em uma nova janela pop-up
+View(df) 
+
+class(df) # Qual a classe de nosso objeto, caso tenhamos esquecido?
+names(df) # retornando apenas o nome das colunas
+
+# Ver o número de linhas e colunas através do comando
+nrow(df)
+ncol(df)
+# dim() de "dimensions"
+dim(df)
+# mostra a estrutura do dataframe, como 
+# quantidade de linhas (obs.) e colunas (variables)
+# nomes das colunas, tipo de dado nesta coluna, primeiros valores
+str(df) 
+
+df$genero # Filtrando o dataframe "df" pela coluna "genero"
+
+df[2] # Filtrando o dataframe pela coluna 2: df[numero] 
+
+df[,2] # Filtrando o dataframe pela coluna 2:
+
+df[,"genero"] # Filtrando o dataframe pelo nome da coluna 2:
+
+# Filtrando o dataframe pelo número da linha: df[número_da_Linha,] . 
+# Repare na necessidade da vírgula.
+df[1,] # imprimindo a linha 1
+
+df[3,] # imprimindo a linha 3
+
+df[1:2,] # retornando as linhas de 1 a 2
+
+# Para o caso de excluir as primeiras linhas
+# exclui as linhas de 1 a 2
+df[-(1:2),]
+df[,-3] # retirando a coluna pelo seu índice
+
+# media da coluna "idade"
+mean(df$idade)
+
+summary(df) # Obtendo uma visão estatística ampla da tabela
+summary(df$genero) # sumário da coluna "gênero" do dataset "df"
+summary(df$idade) # sumário da coluna "idade" do dataset "df"
+
+# testando se valores da coluna "genero" são "fem"
+ df$genero=="fem"
+
+# Filtrando apenas as linhas onde a coluna "genero" for "fem". 
+# Explicando de outro modo: quando "genero" igual a "fem" for verdadeiro, imprima
+df[df$genero=="fem",]
+
+# Filtrando apenas as linhas onde a escolaridade for maior que 12. 
+df[df$idade > 12,]
+```
+
+## Listas (*list*) {#lista}
+
+Listas (ou "vetores genéricos") são conjuntos de vetores mais gerais no R. 
+Podemos colocar tipos diferentes de objetos em uma lista (por exemplo, uma matriz , vetores, dataframes, etc.)
+Para criar uma lista, usamos o comando `list()`
+
+<!-- Lists (“generic vectors”) are another kind of data storage. Lists have elements, each of which can contain any type of R object, i.e. the elements of a list do not have to be of the same type. List elements are accessed through three different indexing operations. These are explained in detail in Indexing. Lists are vectors, and the basic vector types are referred to as atomic vectors where it is necessary to exclude lists. https://cran.r-project.org/doc/manuals/R-lang.html#Basic-types -->
+
+```{r listas, collapse=TRUE, cache=TRUE}
+minha_lista = list(c(T,T,F, F, T, T, F), c("Joaquim", "José", "Silva"), c(3,6,3,67,22) )
+minha_lista
+
+# Acessando o vetor 3 de nossa lista. No caso de listas, usamos o duplo colchete
+minha_lista[[3]]
+
+# Acessando o vetor 2 de nossa lista, item 3
+minha_lista[[2]][3]
+```
+
+É possível também ter uma lista de dataframes
+```{r }
+df_a <- data.frame(a = 1:4, b = 5:8)
+df_b <- data.frame(a = 11:14, b = 15:18)
+df_c <- data.frame(a = 21:24, b = 25:28)
+
+list(df_a, df_b, df_c)
+```
+
+
+## Pipes {#pipes}
+<!-- https://www.datacamp.com/community/tutorials/pipe-r-tutorial -->
+Quando aplicamos uma série de funções em série, o modo tradicional é de fazê-lo é colocando funções dentro de outras funções, as "nested functions", por exemplo:
+
+`função3(função2(função1)))` 
+
+`função1() %>% função2() %>% função3()`
+
+Em maio de 2021 foi introduzido no [R versão 4.1.0 um novo pipe](https://www.r-bloggers.com/2021/05/the-new-r-pipe/), nativo, vindo por  padrão no R, o `|>`, que tem suas peculiaridades. 
+
+# Tidyverse
+
+Vamos instalar e trabalhar com o pacote [dplyr](https://dplyr.tidyverse.org/)
+O tidyverse é uma suíte de pacotes bastante úteis e de uso mais fácil que os pacotes tradicionais do R.
+
+O artigo do Hadley Wickham, o criador da ideia, explicando a "filosofia" dos dados "tidy". 
+> Hadley Wickham. [Tidy Data](https://vita.had.co.nz/papers/tidy-data.pdf). Journal of Statistical Software
+
+Para nós, destes pacotes, os mais interessantes são:
+
+| Pacote tidyverse | descrição |
+|------------------|--------|
+|[tibble](https://tibble.tidyverse.org/)|Para trabalharmos com tibble, um tipo de data frame|
+|[dplyr](https://dplyr.tidyverse.org/)|Para manipulação facilitada de dados|
+|[ggplot2](https://ggplot2.tidyverse.org/)|Famoso pacote de geração de gráficos|
+|[stringr](https://stringr.tidyverse.org/)|Usado na manipução de strings|
+|[readr](https://readr.tidyverse.org/)|Lê dados retangulares (de tabelas) como csv, tsv e fwf|
+|[rvest](https://rvest.tidyverse.org/)| usado para raspar/minerar dados na web de modo fácil|
+|[lubridate](https://lubridate.tidyverse.org/) | Para lidar com data e hora de modo fácil|
+|[purrr](https://purrr.tidyverse.org/)|Usado em programação funcional, torna a construção de loops mais limpa e fácil|
+|[magrittr](https://magrittr.tidyverse.org/)|Para usar pipes (`%>%`). Parte dele é carregado ao carregar outros pacotes da suíte|
+|[forcats](https://forcats.tidyverse.org/)|Usado para trabalharmos com fatores, ao lidar com dados categóricos|
+|[haven](https://haven.tidyverse.org/)|Para ler e salvar arquivos dos softwares SPSS, SAS e Stata|
+|[readxl](https://readxl.tidyverse.org/)|Para ler arquivos do Excell|
+|[tidyr](#tidyr)|Para transofrmar arquivos para o formato tidy|
+
+## Instalando pacotes no R
+
+Instalando via linha de comando
+
+```{r instalandoPacotes}
+#| eval: false
+install.packages("Nome_do_pacote", dependencies=TRUE)
+```
+<!-- no windows, os binários ficam em "C:Users\...\AppData\Local\Temp\ -->
+```{r install packages}
+#| eval: false
+install.packages("dplyr", dependencies=TRUE)
+```
+
+Para checar os pacotes instalados:
+```{r installed_packages, eval=F, collapse=TRUE, cache=TRUE}
+rownames(installed.packages())
+```
+## Verbos (funções) do dplyr 
+- Manipulando linhas:
+    - [`filter()`](#filter) filtra linhas com base nos valores das colunas.
+    - [`slice()`](https://dplyr.tidyverse.org/reference/slice.html) escolhe linhas com base na localização. ou gera uma amostra aleatória dos dados.
+    - [`arrange()`](#arrange) reordena as linhas com base na ordem de uma ou mais colunas. Pode ser combinada com `desc()` para inverter a ordem. Por exemplo, em um dataframe, podemos reordená-la com bbase na ordem alfabética dos nomes, ou das datas ou de alguma outra coluna.
+- Colunas:
+    - [`select()`](#select) seleciona/filtra variáveis/colunas. Para inverter a seleção, usar `select(!Variavel)`
+<!-- changes whether or not a column is included. -->
+    - [`rename()`](#rename) muda o nome das colunas.
+    - [`mutate()`](#mutate) muda os valores de colunas e pode também criar novas colunas (útil para criar nova coluna com base em uma já existente). 
+    - [`relocate()`](#relocate) muda a ordem das colunas.
+- Grupo de linhas:
+    - [`summarise()`](#summarise) colapsa um grupo de linhas em uma linha única, sendo combinada com outros comandos
+    - [`group_by()`](#group_by) junta linhas de mesmo valor (bom para usar com fatores). Deve ser usado em conjunto com outros comandos. (Esta é uma função genérica, isto é, provê implementação de outros pacotes)
+    
+Fonte: Baseado parcialmente em [Introduction to dplyr](https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html).
+
+
+
+```{r }
+library(dplyr)
+tbl <- tibble(num = 1:25, letras = letters[1:25] )
+tbl
+```
+```{r }
+tbl |> filter(num > 5)
+tbl |> filter(letras == "a")
+tbl |> filter(letras != "a")
+tbl |> slice(10:20)
+```
+verbo mutate 
+```{r }
+tbl |> mutate(novo = num * 2)
+# o operador %% retorna a sobra da divisão entre dois numeros
+tbl2 <- tbl |> mutate(par_impar = ifelse(num %% 2 == 0, "par", "impar"))
+tbl2 <- tbl2 |> mutate(par_x_2 = ifelse(par_impar == "par", num * 2, num)) 
+tbl2 |> arrange(par_x_2)
+tbl2 |> arrange(-num)
+# o mesmo que o anterior
+tbl2 |> arrange(desc(num))
+tbl2 |> select(par_impar)
+tbl2 |> select(par_impar, letras)
+tbl2 |> pull(par_impar)
+tbl2 |> rename(ParImpar = par_impar)
+tbl2 |> filter(grepl("im", x = par_impar))
+```
+```{r }
+tbl2 |> 
+  group_by(par_impar) |> 
+  summarize(txt = paste0(letras, collapse = " "))
+
+
+tbl2 |> 
+  group_by(par_impar) |> 
+  summarise(media = mean(num))
+```
+
+
+## Portas lógicas
+https://www.youtube.com/shorts/btdBPai3ppU 
+
+Portas lógicas/calculadora de água
+https://www.youtube.com/watch?v=IxXaizglscw
+
+<!-- It is possible to crate a calculator only using logic gates? -->
+
+
+## Para continuar estudando
+
+- Wickham, H. [R para Ciência de Dados](https://pt.r4ds.hadley.nz/)
+- R com estatística:
+  - [Fernanda Peres](https://www.youtube.com/@FernandaPeres/playlists)
+  - [Fernanda Maciel](https://www.youtube.com/@ProfFernandaMaciel/playlists)
+- Dataviz: [r-graph-gallery](https://r-graph-gallery.com/) 
+
+## Contatos:
+
+E-mail
+GitHub:
+BlueSky:
+Mastodon:
+Linkedin: 
