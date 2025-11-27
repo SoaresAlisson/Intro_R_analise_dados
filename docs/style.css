@@ -1,0 +1,16 @@
+/* Autor */
+/* div.author {/* h1.title { */ 
+h1.title {
+/* div.date {  */
+  /* background-image: url(www/qrcode.png), url(www/qrcode.png); */
+  background-image: url(www/qrcode.png);
+  background-repeat: no-repeat;
+  /* background-position: right; */
+  /* background-position: left center; */
+  background-position: center;
+  /* padding-left: 90px; */
+  /* padding-top: 500px; */
+  padding-bottom: 450px;
+  /* background-position: bottom; */
+  background-size: 200px;
+}

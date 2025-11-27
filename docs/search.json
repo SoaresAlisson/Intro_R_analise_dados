@@ -1,0 +1,219 @@
+[
+  {
+    "objectID": "introR.html#plano-geral",
+    "href": "introR.html#plano-geral",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Plano Geral",
+    "text": "Plano Geral\n\nVisão geral sobre R e suas funcionalidades\nProgramando com R"
+  },
+  {
+    "objectID": "introR.html#por-que-programação",
+    "href": "introR.html#por-que-programação",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Por que Programação?",
+    "text": "Por que Programação?\n\n“Programming as a profession is only moderately interesting. You’re much better off using code as your secret weapon in another profession. People who can code in biology, medicine, government, sociology, physics, history and mathematics are respected and can do amazing things to advance those disciplines”. Zed Shaw. Advice from an Old Programmer.\n\n\nCiência de dados, análise de dados\nHumanidades digitais / ciências sociais computacionais / ciência política computacional / ciências da comunicação computacional / métodos digitais\nProgramação é como Lego:\nAo invés de adequar seu problema de pesquisa às ferramentas disponíveis, pode-se adequar as ferramentas de pesquisa às necessidades dos problemas."
+  },
+  {
+    "objectID": "introR.html#por-que-programação-1",
+    "href": "introR.html#por-que-programação-1",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Por que Programação?",
+    "text": "Por que Programação?\n\nProgramação, assim como aprendizado de línguas, é um círculo de dependências mútuas:\n\n“Para entender X, é preciso entender Y; para entender Y é necessário X”"
+  },
+  {
+    "objectID": "introR.html#por-quê-r",
+    "href": "introR.html#por-quê-r",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Por quê R?",
+    "text": "Por quê R?\n\nR é gratuito, de código aberto\nR é usado na academia, governos e em parte da Indústria.\nCiência de Dados: Python vs. R vs. Julia.\nR possui pipe nativo! x |&gt; f()\nÉ necessário saber estatística?"
+  },
+  {
+    "objectID": "introR.html#para-quê-r",
+    "href": "introR.html#para-quê-r",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Para quê R?",
+    "text": "Para quê R?\n\nCaptação de dados: raspagem com Rvest, uso de API com httr2\ntrabalhar com dados:\n\nBase de dados muito grandes. “No Excel 2010, o tamanho máximo da planilha é 1.048.576 linhas por 16.384 colunas”\nLimitação do R: RAM: “a good rule of thumb is that your machine needs 2-3x the RAM of the size of your data.”\nbases maiores que a memória RAM no R: Polars, DuckDb.\n\nTrabalhar com análise de redes: igraph, tidygraph, ggraph"
+  },
+  {
+    "objectID": "introR.html#para-quê-r-continuação",
+    "href": "introR.html#para-quê-r-continuação",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Para quê R? (continuação)",
+    "text": "Para quê R? (continuação)\n\nVisualização de dados: ggplot2 e derivados. Gráficos interativos.\nConfecção de mapas: maps, rnaturalearth, SF, GeoBr\nCom RMarkdown:\n\ncriação de artigos científicos, livros (online e pdf), sites, blogs, apresentações\nrelatórios automáticos, dashboards, AppsWeb.\nRmarkdown vem sendo substituidos pelo Quarto, menos focado exclusivamente em R, e também em Python, Julia, SQL, etc.\n\nanálise textual, Processamento de Linguagem Natural: Quanteda, tidytext, wordcloud2, ggwordcloud."
+  },
+  {
+    "objectID": "introR.html#história",
+    "href": "introR.html#história",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "História",
+    "text": "História\nA linguagem R foi criada no ano de 1993 por Ross Ihaka e Robert Gentleman do Departamento de Estatística da Universidade de Auckland, da Nova Zelândia, se baseando na linguagem S (por sua vez, criada em 1976). O anúncio oficial de lançamento do R ocorreu em 23 de abril de 1997.\n\nIHAKA, Ross; GENTLEMAN, Robert. “R: A Language for Data Analysis and Graphics”. Journal of Computational and Graphical Statistics. 5 (3): 299. set.1996 doi:10.2307/1390807. ISSN 1061-8600. JSTOR 1390807.\nO Podcast History of Computing com Charles Edge fez um episódio sobre a história do R (em inglês) link: podbay."
+  },
+  {
+    "objectID": "introR.html#história-1",
+    "href": "introR.html#história-1",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "História",
+    "text": "História\n\ntimeline da história do RFonte da imagem: GIRORGI, et al.“The R Language: An Engine for Bioinformatics and Data Science”. Life. 2022, 12, 648."
+  },
+  {
+    "objectID": "introR.html#onde-e-como-rodar-r",
+    "href": "introR.html#onde-e-como-rodar-r",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Onde e como rodar R",
+    "text": "Onde e como rodar R\nLocal:\nDo mais fácil para o mais avançado:\n\nJamovi, Um “SPSS” que entende R, com interface gráfica.\nRstudio\nPositron\nVSCode + plugins\nR.Nvim (usuários avançados): requer o editor de texto Nvim.\nNo Android, virtualizando uma distro Linux:\n\nApp UserLand\ncom termux + proot-distro\n\n\n\nThiago de Arruda https://github.com/tarruda Lua Jackson Aquino UFC"
+  },
+  {
+    "objectID": "introR.html#onde-e-como-rodar-r-1",
+    "href": "introR.html#onde-e-como-rodar-r-1",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Onde e como rodar R",
+    "text": "Onde e como rodar R\nNuvem (Cloud)\n\nJamovi cloud\nPosit Cloud, tem contas gratuitas e pagas\ngoogle.colab\nWebR com WebAssembly (tecnologia recente, em desenvolvimento)"
+  },
+  {
+    "objectID": "introR.html#rbase-x-tidyway-tidyverse",
+    "href": "introR.html#rbase-x-tidyway-tidyverse",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Rbase x Tidyway (tidyverse)",
+    "text": "Rbase x Tidyway (tidyverse)\nHá dois estilos/sintaxes/modos de programar no R:\n\nRBase, o modo tradicional\nTidy way em português, introduzido por Hadley Wickham, e o tidyverse da Posit.\n\nPrincípios para que um conjunto de dados seja tidy: - Cada variável é uma coluna; cada coluna é uma variável. - Cada observação é uma linha; cada linha é uma observação. - Cada valor é uma célula; cada célula é um único valor."
+  },
+  {
+    "objectID": "introR.html#obtendo-ajuda-no-r",
+    "href": "introR.html#obtendo-ajuda-no-r",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Obtendo Ajuda no R",
+    "text": "Obtendo Ajuda no R\nA primeira coisa a se aprender é como conseguir ajuda, como conseguir a informação que precisamos. A busca por ajuda é uma constante, mesmo entre os mais experientes.\n\nVer a documentação no R (RTFM!)\nVer a documentação do pacote no CRAN, Github, etc.\nMecanismo de busca especializado em R https://rseek.org/.\nEm mecanismos de busca tradicional, terminar a query com “in R”, Ex.: “how to convert from list to vector in R”\nPerguntando para LLMs (Inteligência Artificial), mas sempre com pé atrás."
+  },
+  {
+    "objectID": "introR.html#obtendo-ajuda-no-r-1",
+    "href": "introR.html#obtendo-ajuda-no-r-1",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Obtendo Ajuda no R",
+    "text": "Obtendo Ajuda no R\n\nVer fóruns de discussão:\n\nStackoverflow\nTelegram: R-Brasil e R-Humanidades.\nR-Ladies “R-Ladies is a worldwide organization whose mission is to promote gender diversity in the r community.”\nGithub do pacote, nas issues\nReddit\n\nDicas em Foruns:\n\nSua pergunta certamente já foi respondida em algum lugar\nCódigo de etiqueta: “Não pergunte se pode perguntar”"
+  },
+  {
+    "objectID": "introR.html#obtendo-ajuda-de-dentro-do-r-e-do-rstudio",
+    "href": "introR.html#obtendo-ajuda-de-dentro-do-r-e-do-rstudio",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Obtendo ajuda de dentro do R (e do RStudio)",
+    "text": "Obtendo ajuda de dentro do R (e do RStudio)\n(role a barra lateral)\n\nHelp do Rstudio\n\n\n\n\n\n\n\nComando\nDescrição\nExemplo de uso\n\n\n\n\nhelp.start()\npara abrir o sistema de ajuda em HTML no seu navegador\nhelp.start()\n\n\nhelp(\"função\") ou ?funcao()\nAcesso à documentação de funções, data sets e outros. No Rstudio, a ajuda é aberta na aba “Help”. Caso rode direto no console, sem o RStudio, uma vez dentro da página de ajuda, digite / para realizar busca e q para sair\n?getwd ou help(getwd)\n\n\nhelp(função, package=\"NOME_PACOTE\")\npara obter ajudar de um pacote que não foi carregado\nhelp(rlm, package=\"MASS\") Ajuda para a função rlm() do pacote MASS\n\n\nhelp(package = 'NOME_PACOTE')\nMostra um índice de páginas de ajuda para o pacote\nhelp(package = 'dplyr'\n\n\nexample()\nMostra exemplos de uso da função\nexample(grep)\n\n\nhelp.search() ou ??busca\nPara busca mais vaga. Caso não se lembre do nome exato da função, ou caso busque uma função que faça determinada tarefa\n??regression mostra diversas funções de diversos pacotes que contém a palavra “regression”\n\n\nRSiteSearch()\nBusca no seu navegador (browser) um padrão/assunto em sites especializados em R\nRSiteSearch(\"text analysis\")\n\n\nargs()\nMostra os argumentos que uma função pode receber.\nargs(grep)\n\n\napropos()\nBusca pelo nome de uma função. Útil quando não lembramos exatamente o nome de uma função\napropos(\"grep\")\n\n\ndemo()\nLista todas as demonstrações de todos os seus pacotes\ndemo()\n\n\ndemo(package=\"package-name\")\nlista as demonstrações de um pacote particular\ndemo(package=\"stats\")\n\n\nlsf.str(\"package:nome_do_pacote\")\nMostra as funções do pacote (que precisa já ter sido carregado)\nlsf.str(\"package:dplyr\")\n\n\nls(\"package:nome_do_pacote\")\nMostra os objetos do pacote (que precisa já ter sido carregado)\nls(\"package:dplyr\")\n\n\nsearch()\nLista os pacotes já carregados\nsearch()\n\n\n\nFonte: Versão expandida de Getting Help with R.\nOutra dica é buscar a documentação do pacote no site do CRAN ou buscar por problemas específicos no site Stack Overflow."
+  },
+  {
+    "objectID": "introR.html#operações-matemáticas-básicas-no-r",
+    "href": "introR.html#operações-matemáticas-básicas-no-r",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Operações matemáticas básicas no R",
+    "text": "Operações matemáticas básicas no R\nOperadores\n\n1 + 1\n\n[1] 2\n\n3-2\n\n[1] 1\n\n4/2\n\n[1] 2\n\n# 3 elevado a 2\n3**2\n\n[1] 9\n\n# checando a sobra de divisões: %%\n4 %% 2\n\n[1] 0\n\n5 %% 2\n\n[1] 1"
+  },
+  {
+    "objectID": "introR.html#RDataTypes",
+    "href": "introR.html#RDataTypes",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Tipos de Dados no R (data types)",
+    "text": "Tipos de Dados no R (data types)\n\nIntegrais ou “integer” são um tipo de dado sem frações, ou números inteiros, podendo ser positivos ou negativos.\nTipos reais, ou float são números que possuem fração. Estes nomes tem a ver com o modo com o computador salva esta informação. O float possui tamanho de 4 bytes, e se o número possuir mais de 7 dígitos, o valor é arredondado para 7. Já o “double” ou &lt;dbl&gt; double-precision floating point number possui 8 bytes, o “dobro” do float, podendo chegar a 15 dígitos de acurácia. o que lhe confere maior acurácia, mas também ocupa mais espaço e requer mais processamento computacional. Esta diferença entre integer e double no passado representava ganho considerável na performance computacional, apesar de hoje em dia não ser mais tão relevante, Se quiser saber melhor sobre float e double, veja este artigo “Float vs Double”). Algumas linguagens possuem até o tipo “long double” ou big decimal, que possuem acurácia maior que o double. Portanto, “double” tem recebe este nome pelo modo como é salvo no computador."
+  },
+  {
+    "objectID": "introR.html#variáveis",
+    "href": "introR.html#variáveis",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Variáveis",
+    "text": "Variáveis\n\n# Criando uma string, texto (character). Tem de ser delimitado entre aspas\nminha_variavel_texto &lt;- \"bla\"\nminha_variavel_texto \n## [1] \"bla\"\nclass(minha_variavel_texto)\n## [1] \"character\"\n\nCriando uma variável numérica. Não pode ser delimitado por aspas.\n\nminha_variavel_numerica &lt;- 2\nminha_variavel_numerica\n\n[1] 2\n\nclass(minha_variavel_numerica)\n\n[1] \"numeric\"\n\n# Criando um integral:\nminha_variavel_integral &lt;- 5L\nminha_variavel_integral\n\n[1] 5\n\nclass(minha_variavel_integral)\n\n[1] \"integer\"\n\n\nCriando um variável lógica. Também sem aspas.\n\n## 5 é maior que 3?\nminha_variavel_logica &lt;- 5 &gt; 3\nminha_variavel_logica\n\n[1] TRUE\n\nclass(minha_variavel_logica)\n\n[1] \"logical\"\n\n## 5 é menor que 3?\nminha_variavel_logica2 &lt;- 5 &lt; 3\nminha_variavel_logica2\n\n[1] FALSE\n\nminha_variavel_logica3 &lt;- TRUE # É possível atribuir\nminha_variavel_logica3\n\n[1] TRUE\n\nminha_variavel_logica4 &lt;- F # Também é possível usar abreviaturas \"T\" e \"F\"\nminha_variavel_logica4\n\n[1] FALSE\n\n\n\n# Criando um número complexo:\nnumero_complexo &lt;- 3 + 2i     \nnumero_complexo\n\n[1] 3+2i\n\nclass(numero_complexo)\n\n[1] \"complex\"\n\n# Convertendo para raw\n## convertendo character para raw\nmeuraw &lt;- charToRaw('teste')\nmeuraw\n\n[1] 74 65 73 74 65\n\nclass(meuraw)\n\n[1] \"raw\""
+  },
+  {
+    "objectID": "introR.html#convertendo-dados",
+    "href": "introR.html#convertendo-dados",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Convertendo dados",
+    "text": "Convertendo dados\nNa criação de tipos de dados, pode-se usar de coerção (coercion) através das funções as.\n\n\n\nFunção\nCoerção para\n\n\n\n\nas.numeric\nNumeric\n\n\nas.integer\nInteger\n\n\nas.double\nDouble\n\n\nas.character\nCharacter (string)\n\n\nas.logical\nBoolean\n\n\nas.raw\nRaw\n\n\n\n\nclass(4.5)\n\n[1] \"numeric\"\n\nas.integer(4.5)\n\n[1] 4\n\nas.character(5)\n\n[1] \"5\""
+  },
+  {
+    "objectID": "introR.html#estrutura-de-dados-no-r-data-structures",
+    "href": "introR.html#estrutura-de-dados-no-r-data-structures",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Estrutura de dados no R (Data Structures)",
+    "text": "Estrutura de dados no R (Data Structures)\nVetor (vector)\nComo dito no manual do R, “Pode-se conceber vetores como células contíguas contendo dados” (Vectors can be thought of as contiguous cells containing data”), ou uma série de valores do mesmo tipo de dado. Vetor é a estrutura de dados mais comum no R, os tipos básicos de vetores atômicos são aqueles seis mencionados anteriormente."
+  },
+  {
+    "objectID": "introR.html#dataframes",
+    "href": "introR.html#dataframes",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Data Frames",
+    "text": "Data Frames\n\n# Criando 3 vetores com valores aleatórios\nidade &lt;-  as.integer(c(12,23,35)) \ngenero &lt;- as.character(c(\"fem\", \"mas\", \"fem\")) \nraça &lt;- as.character(c(\"pret\", \"branc\", \"pard\")) \n\n# Jogando estes vetores no nosso dataframe, que vamos nomear de \"df\"\ndf &lt;- data.frame(idade, genero, raça) \ndf # vendo nosso dataframe no console\n##   idade genero  raça\n## 1    12    fem  pret\n## 2    23    mas branc\n## 3    35    fem  pard\n\n# ver o dataframe em uma nova janela pop-up\nView(df) \n\nclass(df) # Qual a classe de nosso objeto, caso tenhamos esquecido?\n## [1] \"data.frame\"\nnames(df) # retornando apenas o nome das colunas\n## [1] \"idade\"  \"genero\" \"raça\"\n\n# Ver o número de linhas e colunas através do comando\nnrow(df)\n## [1] 3\nncol(df)\n## [1] 3\n# dim() de \"dimensions\"\ndim(df)\n## [1] 3 3\n# mostra a estrutura do dataframe, como \n# quantidade de linhas (obs.) e colunas (variables)\n# nomes das colunas, tipo de dado nesta coluna, primeiros valores\nstr(df) \n## 'data.frame':    3 obs. of  3 variables:\n##  $ idade : int  12 23 35\n##  $ genero: chr  \"fem\" \"mas\" \"fem\"\n##  $ raça  : chr  \"pret\" \"branc\" \"pard\"\n\ndf$genero # Filtrando o dataframe \"df\" pela coluna \"genero\"\n## [1] \"fem\" \"mas\" \"fem\"\n\ndf[2] # Filtrando o dataframe pela coluna 2: df[numero] \n##   genero\n## 1    fem\n## 2    mas\n## 3    fem\n\ndf[,2] # Filtrando o dataframe pela coluna 2:\n## [1] \"fem\" \"mas\" \"fem\"\n\ndf[,\"genero\"] # Filtrando o dataframe pelo nome da coluna 2:\n## [1] \"fem\" \"mas\" \"fem\"\n\n# Filtrando o dataframe pelo número da linha: df[número_da_Linha,] . \n# Repare na necessidade da vírgula.\ndf[1,] # imprimindo a linha 1\n##   idade genero raça\n## 1    12    fem pret\n\ndf[3,] # imprimindo a linha 3\n##   idade genero raça\n## 3    35    fem pard\n\ndf[1:2,] # retornando as linhas de 1 a 2\n##   idade genero  raça\n## 1    12    fem  pret\n## 2    23    mas branc\n\n# Para o caso de excluir as primeiras linhas\n# exclui as linhas de 1 a 2\ndf[-(1:2),]\n##   idade genero raça\n## 3    35    fem pard\ndf[,-3] # retirando a coluna pelo seu índice\n##   idade genero\n## 1    12    fem\n## 2    23    mas\n## 3    35    fem\n\n# media da coluna \"idade\"\nmean(df$idade)\n## [1] 23.33333\n\nsummary(df) # Obtendo uma visão estatística ampla da tabela\n##      idade          genero              raça          \n##  Min.   :12.00   Length:3           Length:3          \n##  1st Qu.:17.50   Class :character   Class :character  \n##  Median :23.00   Mode  :character   Mode  :character  \n##  Mean   :23.33                                        \n##  3rd Qu.:29.00                                        \n##  Max.   :35.00\nsummary(df$genero) # sumário da coluna \"gênero\" do dataset \"df\"\n##    Length     Class      Mode \n##         3 character character\nsummary(df$idade) # sumário da coluna \"idade\" do dataset \"df\"\n##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. \n##   12.00   17.50   23.00   23.33   29.00   35.00\n\n# testando se valores da coluna \"genero\" são \"fem\"\n df$genero==\"fem\"\n## [1]  TRUE FALSE  TRUE\n\n# Filtrando apenas as linhas onde a coluna \"genero\" for \"fem\". \n# Explicando de outro modo: quando \"genero\" igual a \"fem\" for verdadeiro, imprima\ndf[df$genero==\"fem\",]\n##   idade genero raça\n## 1    12    fem pret\n## 3    35    fem pard\n\n# Filtrando apenas as linhas onde a escolaridade for maior que 12. \ndf[df$idade &gt; 12,]\n##   idade genero  raça\n## 2    23    mas branc\n## 3    35    fem  pard"
+  },
+  {
+    "objectID": "introR.html#lista",
+    "href": "introR.html#lista",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Listas (list)",
+    "text": "Listas (list)\nListas (ou “vetores genéricos”) são conjuntos de vetores mais gerais no R. Podemos colocar tipos diferentes de objetos em uma lista (por exemplo, uma matriz , vetores, dataframes, etc.) Para criar uma lista, usamos o comando list()\n\n\nminha_lista = list(c(T,T,F, F, T, T, F), c(\"Joaquim\", \"José\", \"Silva\"), c(3,6,3,67,22) )\nminha_lista\n## [[1]]\n## [1]  TRUE  TRUE FALSE FALSE  TRUE  TRUE FALSE\n## \n## [[2]]\n## [1] \"Joaquim\" \"José\"    \"Silva\"  \n## \n## [[3]]\n## [1]  3  6  3 67 22\n\n# Acessando o vetor 3 de nossa lista. No caso de listas, usamos o duplo colchete\nminha_lista[[3]]\n## [1]  3  6  3 67 22\n\n# Acessando o vetor 2 de nossa lista, item 3\nminha_lista[[2]][3]\n## [1] \"Silva\"\n\nÉ possível também ter uma lista de dataframes\n\ndf_a &lt;- data.frame(a = 1:4, b = 5:8)\ndf_b &lt;- data.frame(a = 11:14, b = 15:18)\ndf_c &lt;- data.frame(a = 21:24, b = 25:28)\n\nlist(df_a, df_b, df_c)\n\n[[1]]\n  a b\n1 1 5\n2 2 6\n3 3 7\n4 4 8\n\n[[2]]\n   a  b\n1 11 15\n2 12 16\n3 13 17\n4 14 18\n\n[[3]]\n   a  b\n1 21 25\n2 22 26\n3 23 27\n4 24 28"
+  },
+  {
+    "objectID": "introR.html#pipes",
+    "href": "introR.html#pipes",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Pipes",
+    "text": "Pipes\n\nQuando aplicamos uma série de funções em série, o modo tradicional é de fazê-lo é colocando funções dentro de outras funções, as “nested functions”, por exemplo:\nfunção3(função2(função1)))\nfunção1() %&gt;% função2() %&gt;% função3()\nEm maio de 2021 foi introduzido no R versão 4.1.0 um novo pipe, nativo, vindo por padrão no R, o |&gt;, que tem suas peculiaridades."
+  },
+  {
+    "objectID": "introR.html#instalando-pacotes-no-r",
+    "href": "introR.html#instalando-pacotes-no-r",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Instalando pacotes no R",
+    "text": "Instalando pacotes no R\nInstalando via linha de comando\n\ninstall.packages(\"Nome_do_pacote\", dependencies=TRUE)\n\n\n\ninstall.packages(\"dplyr\", dependencies=TRUE)\n\nPara checar os pacotes instalados:\n\nrownames(installed.packages())"
+  },
+  {
+    "objectID": "introR.html#verbos-funções-do-dplyr",
+    "href": "introR.html#verbos-funções-do-dplyr",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Verbos (funções) do dplyr",
+    "text": "Verbos (funções) do dplyr\n\nManipulando linhas:\n\nfilter() filtra linhas com base nos valores das colunas.\nslice() escolhe linhas com base na localização. ou gera uma amostra aleatória dos dados.\narrange() reordena as linhas com base na ordem de uma ou mais colunas. Pode ser combinada com desc() para inverter a ordem. Por exemplo, em um dataframe, podemos reordená-la com bbase na ordem alfabética dos nomes, ou das datas ou de alguma outra coluna.\n\nColunas:\n\nselect() seleciona/filtra variáveis/colunas. Para inverter a seleção, usar select(!Variavel) \nrename() muda o nome das colunas.\nmutate() muda os valores de colunas e pode também criar novas colunas (útil para criar nova coluna com base em uma já existente).\nrelocate() muda a ordem das colunas.\n\nGrupo de linhas:\n\nsummarise() colapsa um grupo de linhas em uma linha única, sendo combinada com outros comandos\ngroup_by() junta linhas de mesmo valor (bom para usar com fatores). Deve ser usado em conjunto com outros comandos. (Esta é uma função genérica, isto é, provê implementação de outros pacotes)\n\n\nFonte: Baseado parcialmente em Introduction to dplyr.\n\nlibrary(dplyr)\ntbl &lt;- tibble(num = 1:25, letras = letters[1:25] )\ntbl\n\n# A tibble: 25 × 2\n     num letras\n   &lt;int&gt; &lt;chr&gt; \n 1     1 a     \n 2     2 b     \n 3     3 c     \n 4     4 d     \n 5     5 e     \n 6     6 f     \n 7     7 g     \n 8     8 h     \n 9     9 i     \n10    10 j     \n# ℹ 15 more rows\n\n\n\ntbl |&gt; filter(num &gt; 5)\n\n# A tibble: 20 × 2\n     num letras\n   &lt;int&gt; &lt;chr&gt; \n 1     6 f     \n 2     7 g     \n 3     8 h     \n 4     9 i     \n 5    10 j     \n 6    11 k     \n 7    12 l     \n 8    13 m     \n 9    14 n     \n10    15 o     \n11    16 p     \n12    17 q     \n13    18 r     \n14    19 s     \n15    20 t     \n16    21 u     \n17    22 v     \n18    23 w     \n19    24 x     \n20    25 y     \n\ntbl |&gt; filter(letras == \"a\")\n\n# A tibble: 1 × 2\n    num letras\n  &lt;int&gt; &lt;chr&gt; \n1     1 a     \n\ntbl |&gt; filter(letras != \"a\")\n\n# A tibble: 24 × 2\n     num letras\n   &lt;int&gt; &lt;chr&gt; \n 1     2 b     \n 2     3 c     \n 3     4 d     \n 4     5 e     \n 5     6 f     \n 6     7 g     \n 7     8 h     \n 8     9 i     \n 9    10 j     \n10    11 k     \n# ℹ 14 more rows\n\ntbl |&gt; slice(10:20)\n\n# A tibble: 11 × 2\n     num letras\n   &lt;int&gt; &lt;chr&gt; \n 1    10 j     \n 2    11 k     \n 3    12 l     \n 4    13 m     \n 5    14 n     \n 6    15 o     \n 7    16 p     \n 8    17 q     \n 9    18 r     \n10    19 s     \n11    20 t     \n\n\nverbo mutate\n\ntbl |&gt; mutate(novo = num * 2)\n\n# A tibble: 25 × 3\n     num letras  novo\n   &lt;int&gt; &lt;chr&gt;  &lt;dbl&gt;\n 1     1 a          2\n 2     2 b          4\n 3     3 c          6\n 4     4 d          8\n 5     5 e         10\n 6     6 f         12\n 7     7 g         14\n 8     8 h         16\n 9     9 i         18\n10    10 j         20\n# ℹ 15 more rows\n\n# o operador %% retorna a sobra da divisão entre dois numeros\ntbl2 &lt;- tbl |&gt; mutate(par_impar = ifelse(num %% 2 == 0, \"par\", \"impar\"))\ntbl2 &lt;- tbl2 |&gt; mutate(par_x_2 = ifelse(par_impar == \"par\", num * 2, num)) \ntbl2 |&gt; arrange(par_x_2)\n\n# A tibble: 25 × 4\n     num letras par_impar par_x_2\n   &lt;int&gt; &lt;chr&gt;  &lt;chr&gt;       &lt;dbl&gt;\n 1     1 a      impar           1\n 2     3 c      impar           3\n 3     2 b      par             4\n 4     5 e      impar           5\n 5     7 g      impar           7\n 6     4 d      par             8\n 7     9 i      impar           9\n 8    11 k      impar          11\n 9     6 f      par            12\n10    13 m      impar          13\n# ℹ 15 more rows\n\ntbl2 |&gt; arrange(-num)\n\n# A tibble: 25 × 4\n     num letras par_impar par_x_2\n   &lt;int&gt; &lt;chr&gt;  &lt;chr&gt;       &lt;dbl&gt;\n 1    25 y      impar          25\n 2    24 x      par            48\n 3    23 w      impar          23\n 4    22 v      par            44\n 5    21 u      impar          21\n 6    20 t      par            40\n 7    19 s      impar          19\n 8    18 r      par            36\n 9    17 q      impar          17\n10    16 p      par            32\n# ℹ 15 more rows\n\n# o mesmo que o anterior\ntbl2 |&gt; arrange(desc(num))\n\n# A tibble: 25 × 4\n     num letras par_impar par_x_2\n   &lt;int&gt; &lt;chr&gt;  &lt;chr&gt;       &lt;dbl&gt;\n 1    25 y      impar          25\n 2    24 x      par            48\n 3    23 w      impar          23\n 4    22 v      par            44\n 5    21 u      impar          21\n 6    20 t      par            40\n 7    19 s      impar          19\n 8    18 r      par            36\n 9    17 q      impar          17\n10    16 p      par            32\n# ℹ 15 more rows\n\ntbl2 |&gt; select(par_impar)\n\n# A tibble: 25 × 1\n   par_impar\n   &lt;chr&gt;    \n 1 impar    \n 2 par      \n 3 impar    \n 4 par      \n 5 impar    \n 6 par      \n 7 impar    \n 8 par      \n 9 impar    \n10 par      \n# ℹ 15 more rows\n\ntbl2 |&gt; select(par_impar, letras)\n\n# A tibble: 25 × 2\n   par_impar letras\n   &lt;chr&gt;     &lt;chr&gt; \n 1 impar     a     \n 2 par       b     \n 3 impar     c     \n 4 par       d     \n 5 impar     e     \n 6 par       f     \n 7 impar     g     \n 8 par       h     \n 9 impar     i     \n10 par       j     \n# ℹ 15 more rows\n\ntbl2 |&gt; pull(par_impar)\n\n [1] \"impar\" \"par\"   \"impar\" \"par\"   \"impar\" \"par\"   \"impar\" \"par\"   \"impar\"\n[10] \"par\"   \"impar\" \"par\"   \"impar\" \"par\"   \"impar\" \"par\"   \"impar\" \"par\"  \n[19] \"impar\" \"par\"   \"impar\" \"par\"   \"impar\" \"par\"   \"impar\"\n\ntbl2 |&gt; rename(ParImpar = par_impar)\n\n# A tibble: 25 × 4\n     num letras ParImpar par_x_2\n   &lt;int&gt; &lt;chr&gt;  &lt;chr&gt;      &lt;dbl&gt;\n 1     1 a      impar          1\n 2     2 b      par            4\n 3     3 c      impar          3\n 4     4 d      par            8\n 5     5 e      impar          5\n 6     6 f      par           12\n 7     7 g      impar          7\n 8     8 h      par           16\n 9     9 i      impar          9\n10    10 j      par           20\n# ℹ 15 more rows\n\ntbl2 |&gt; filter(grepl(\"im\", x = par_impar))\n\n# A tibble: 13 × 4\n     num letras par_impar par_x_2\n   &lt;int&gt; &lt;chr&gt;  &lt;chr&gt;       &lt;dbl&gt;\n 1     1 a      impar           1\n 2     3 c      impar           3\n 3     5 e      impar           5\n 4     7 g      impar           7\n 5     9 i      impar           9\n 6    11 k      impar          11\n 7    13 m      impar          13\n 8    15 o      impar          15\n 9    17 q      impar          17\n10    19 s      impar          19\n11    21 u      impar          21\n12    23 w      impar          23\n13    25 y      impar          25\n\n\n\ntbl2 |&gt; \n  group_by(par_impar) |&gt; \n  summarize(txt = paste0(letras, collapse = \" \"))\n\n# A tibble: 2 × 2\n  par_impar txt                      \n  &lt;chr&gt;     &lt;chr&gt;                    \n1 impar     a c e g i k m o q s u w y\n2 par       b d f h j l n p r t v x  \n\ntbl2 |&gt; \n  group_by(par_impar) |&gt; \n  summarise(media = mean(num))\n\n# A tibble: 2 × 2\n  par_impar media\n  &lt;chr&gt;     &lt;dbl&gt;\n1 impar        13\n2 par          13"
+  },
+  {
+    "objectID": "introR.html#portas-lógicas",
+    "href": "introR.html#portas-lógicas",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Portas lógicas",
+    "text": "Portas lógicas\nhttps://www.youtube.com/shorts/btdBPai3ppU\nPortas lógicas/calculadora de água https://www.youtube.com/watch?v=IxXaizglscw"
+  },
+  {
+    "objectID": "introR.html#para-continuar-estudando",
+    "href": "introR.html#para-continuar-estudando",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Para continuar estudando",
+    "text": "Para continuar estudando\n\nWickham, H. R para Ciência de Dados, em português\nR com estatística:\n\nFernanda Peres\nFernanda Maciel\n\n\nDataviz: - r-graph-gallery - awesome-ggplot2"
+  },
+  {
+    "objectID": "introR.html#grupos-fóruns",
+    "href": "introR.html#grupos-fóruns",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Grupos, Fóruns",
+    "text": "Grupos, Fóruns\n\nR-Brasil\nR-Humanidades\n[Análise Textual Computacional e Humanidades digitais]https://t.me/humanidadesdigitiais\nAnálise de redes - Brasil 🕸"
+  },
+  {
+    "objectID": "introR.html#contatos",
+    "href": "introR.html#contatos",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Contatos:",
+    "text": "Contatos:\nE-mail GitHub BlueSky Linkedin Mastodon"
+  },
+  {
+    "objectID": "introR.html#coment",
+    "href": "introR.html#coment",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Comentando o código",
+    "text": "Comentando o código\nNas linguagens de programação é possível acrescentar comentários para orientar os humanos e que não serão lidos pelo computador. Cada linguagem tem o seu próprio padrão. No R, assim como em muitas linguagens de programação, os comentários no código são feito com a tralha # ou hashtag, jogo da velha, etc. Tudo que vier depois deste símbolo é então ignorado.\n\nprint(\"Olá mundo!\")\n\n[1] \"Olá mundo!\"\n\nprint(\"Olá mundo R!\") # comentário que o computador ignora\n\n[1] \"Olá mundo R!\"\n\n# Também este comentário é ignorado"
+  },
+  {
+    "objectID": "introR.html#fatores",
+    "href": "introR.html#fatores",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Fator (Factor)",
+    "text": "Fator (Factor)\nConsidere a seguinte tabela fictícia:\n\n\n\nNome\nAltura(cm)\nRegião do país\n\n\n\n\nFulano\n175\nNE\n\n\nCiclano\n134\nSE\n\n\nBeltrano\n166\nS\n\n\nJoão\n187\nS\n\n\nMaria\n173\nNE\n\n\nJosé\n159\nCO\n\n\nJoaquim\n161\nSE\n\n\n\nSe em uma coluna certos valores se repetem, podemos considerá-los como “fatores”. No caso, a coluna “Nome” possui valores únicos, a coluna “Altura” também, mas a coluna “Região” possui uma quantidade limitada de valores que se repetirão: N,S,NO,SE,CO. Podemos então considerar os valores desta coluna como “fatores”. Fatores podem ser tanto strings, como no caso acima, como integrais, como no caso da idade de estudantes de uma mesma turma.\nUm exemplo prático:\n\n# Criando um vetor de caracteres com siglas de aeroportos brasileiros\naeroportos &lt;- c(\"BSB\", \"CON\", \"BSB\", \"VIC\", \"GUA\", \"FOR\", \"MAO\",\"GUA\", \"CON\", \"CON\", \"REC\", \"UDI\", \"VIC\", \"GUA\")\ntable(aeroportos)\n## aeroportos\n## BSB CON FOR GUA MAO REC UDI VIC \n##   2   3   1   3   1   1   1   2\n\n# Se tento criar um barplot com os valores, dá erro:\nbarplot(table(aeroportos))\n\n\n# Temos de transformar os dados em um fator, que vamos chamar de \"aeroportos.factor\"\naeroportos.fator &lt;- factor(aeroportos)\n# Perceba que \"Levels\" mostra os valores sem repetição\naeroportos.fator \n##  [1] BSB CON BSB VIC GUA FOR MAO GUA CON CON REC UDI VIC GUA\n## Levels: BSB CON FOR GUA MAO REC UDI VIC\n# Mostrando a frequência de cada termo com a função 'summary()'\nsummary(aeroportos.fator) \n## BSB CON FOR GUA MAO REC UDI VIC \n##   2   3   1   3   1   1   1   2\n\n# Agora é possível gerar o gráfico de barras (barplot)\nbarplot(summary(aeroportos.fator))\n\nFatores são comuns em tabelas, mas são raros em análise textual. Assim, ao trabalhar com análise textual, convém mudar as opções globais de strings, para não serem consideradas fatores:\n\noptions(stringsAsFactors = FALSE)\n# ou podemos transformar informações em fatores através do comando \naeroportos.fator &lt;- as.factor(aeroportos)\naeroportos.fator \n##  [1] BSB CON BSB VIC GUA FOR MAO GUA CON CON REC UDI VIC GUA\n## Levels: BSB CON FOR GUA MAO REC UDI VIC\n\nFator é um tipo de dado usado para campos com valores pré-definidos, valores finitos, como em dados categóricos. Assim, por exemplo, raça, ou status matrimonial contém um número finito de valores (solteira(o), amasiada(o), casada(o), divorciada(o), viúva(o)). No caso dos aeroportos, podemos ver os valores únicos com o comando levels()\n\nlevels(aeroportos.fator)\n## [1] \"BSB\" \"CON\" \"FOR\" \"GUA\" \"MAO\" \"REC\" \"UDI\" \"VIC\""
+  },
+  {
+    "objectID": "introR.html#matrix",
+    "href": "introR.html#matrix",
+    "title": "X Seminário Discente PPGS/UFMG",
+    "section": "Matriz (Matrix)",
+    "text": "Matriz (Matrix)\n\nmeme-matrizVejamos as matrizes. Podemos pensar em matrizes como tabelas contendo dados do mesmo tipo. Vamos gerar uma matriz para termos contato com uma.\n\n# 1:12=Os elementos da nossa matriz, 1 a 12\n# 4=linhas no eixo vertical 3=linhas no eixo horizontal\nminha.matriz &lt;- matrix(1:12, 4, 3)\nminha.matriz\n##      [,1] [,2] [,3]\n## [1,]    1    5    9\n## [2,]    2    6   10\n## [3,]    3    7   11\n## [4,]    4    8   12\n\n# Acessando itens, linha 2, coluna 3\nminha.matriz[2, 3]\n## [1] 10\n\n# Acessando uma linha inteira\nminha.matriz[2, ]\n## [1]  2  6 10"
+  }
+]
